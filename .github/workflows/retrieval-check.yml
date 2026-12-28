@@ -32,11 +32,11 @@ jobs:
           cd "$RUNNER_TEMP/before"
           python -m venv "$RUNNER_TEMP/venv"
           . "$RUNNER_TEMP/venv/bin/activate"
-          pip install -r requirements.txt memora-checks==0.1.18.dev1
+          pip install -r requirements.txt memora-checks==0.1.18.dev2
           memora-checks run --record "$RUNNER_TEMP/before.jsonl"
       - name: Install the app from requirements.txt
         run: |
-          pip install -r requirements.txt memora-checks==0.1.18.dev1
+          pip install -r requirements.txt memora-checks==0.1.18.dev2
       - name: Name the questions that lost their source
         run: memora-checks run --github-summary --pr-comment "$RUNNER_TEMP/memora-comment.json" --against "$RUNNER_TEMP/before.jsonl"
       - name: Keep the result for memora-comment.yml

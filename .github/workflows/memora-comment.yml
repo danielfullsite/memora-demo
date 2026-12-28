@@ -35,6 +35,6 @@ jobs:
           path: main
           sparse-checkout: wheels
           persist-credentials: false
-      - run: pipx run --spec "$GITHUB_WORKSPACE/main/wheels/memora_checks-0.1.18.dev1-py3-none-any.whl" memora-checks comment "$RUNNER_TEMP/memora/memora-comment.json"
+      - run: pipx run --spec "$GITHUB_WORKSPACE/main/wheels/memora_checks-0.1.18.dev2-py3-none-any.whl" memora-checks comment "$RUNNER_TEMP/memora/memora-comment.json"
         env:
           GITHUB_TOKEN: ${{ github.token }}
