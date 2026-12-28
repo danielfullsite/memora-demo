@@ -7,3 +7,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: danielfullsite/memora-checks@9e28bbe35068fcdeed3d3970a44374bd811300b8
+        with:
+          search: shop.search:search
