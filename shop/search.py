@@ -7,7 +7,7 @@ CHUNK = 60  # words
 
 
 def words(text):
-    return set(re.findall(r"[a-z]{4,}", text.lower()))
+    return set(re.findall(r"[a-z]{5,}", text.lower()))
 
 
 def search(question, limit=5):
