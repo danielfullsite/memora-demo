@@ -8,7 +8,7 @@ sys.path.insert(0, str(ROOT))
 
 from shop.search import search as your_search
 
-K = 2  # how many results reach your model
+K = 5  # how many results reach your model
 
 
 def search(question):

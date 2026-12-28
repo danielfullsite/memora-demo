@@ -1,75 +1,293 @@
 {
-  "note": "Checked by hand for this demo: each one is something a customer asks, with the page it should find.",
+  "note": "Written by hand for this demo, before any search was run: what a customer could ask, and the section it should find.",
   "questions": [
     {
-      "question": "How do I reset my password?",
+      "question": "How many days do I have to send something back?",
       "expected": [
-        "account.md"
-      ],
-      "from": "a heading in docs/account.md"
+        "returns.md#Return window"
+      ]
     },
     {
-      "question": "Where do I download an invoice?",
+      "question": "I don't have a printer, how do I return an item?",
       "expected": [
-        "billing.md"
-      ],
-      "from": "a heading in docs/billing.md"
+        "returns.md#How to start a return"
+      ]
     },
     {
-      "question": "How long do I have to return something?",
+      "question": "How long does a refund take to show on my card?",
       "expected": [
-        "returns.md"
-      ],
-      "from": "a heading in docs/returns.md"
+        "returns.md#When you get your money back"
+      ]
     },
     {
-      "question": "When does my order arrive?",
+      "question": "Can I return a pillow I already opened?",
       "expected": [
-        "shipping.md"
-      ],
-      "from": "a heading in docs/shipping.md"
+        "returns.md#Items we can't take back"
+      ]
     },
     {
-      "question": "What does the warranty cover?",
+      "question": "Can I get money back for something I bought in the sale?",
       "expected": [
-        "warranty.md"
-      ],
-      "from": "a heading in docs/warranty.md"
+        "returns.md#Sale and clearance items"
+      ]
     },
     {
-      "question": "Can I change my email address?",
+      "question": "How long does standard delivery take?",
       "expected": [
-        "account.md"
-      ],
-      "from": "a heading in docs/account.md"
+        "shipping.md#Delivery times"
+      ]
     },
     {
-      "question": "Which cards do you accept?",
+      "question": "How much do I have to spend for free delivery?",
       "expected": [
-        "billing.md"
-      ],
-      "from": "a heading in docs/billing.md"
+        "shipping.md#Delivery cost"
+      ]
     },
     {
-      "question": "Can I return a sale item?",
+      "question": "Do you send furniture to Canada?",
       "expected": [
-        "returns.md"
-      ],
-      "from": "a heading in docs/returns.md"
+        "shipping.md#Countries we send to"
+      ]
     },
     {
-      "question": "Do you ship to Canada?",
+      "question": "Where is my parcel?",
       "expected": [
-        "shipping.md"
-      ],
-      "from": "a heading in docs/shipping.md"
+        "shipping.md#Tracking a parcel"
+      ]
     },
     {
-      "question": "How do I claim the warranty?",
+      "question": "What happens if nobody is at home when the driver comes?",
       "expected": [
-        "warranty.md"
-      ],
-      "from": "a heading in docs/warranty.md"
+        "shipping.md#Nobody at home"
+      ]
+    },
+    {
+      "question": "I typed the wrong delivery address, can I change it?",
+      "expected": [
+        "shipping.md#Changing the address"
+      ]
+    },
+    {
+      "question": "Can I pay with a gift card and a bank card in the same order?",
+      "expected": [
+        "payments.md#Ways to pay"
+      ]
+    },
+    {
+      "question": "Why was my card charged two times for the same order?",
+      "expected": [
+        "payments.md#When we charge your card"
+      ]
+    },
+    {
+      "question": "Can I pay for a sofa in parts?",
+      "expected": [
+        "payments.md#Paying in parts"
+      ]
+    },
+    {
+      "question": "Why was my payment declined?",
+      "expected": [
+        "payments.md#A payment was declined"
+      ]
+    },
+    {
+      "question": "Where do I download an invoice for my company?",
+      "expected": [
+        "payments.md#Invoices"
+      ]
+    },
+    {
+      "question": "How long does a digital gift card take to arrive?",
+      "expected": [
+        "giftcards.md#Buying a gift card"
+      ]
+    },
+    {
+      "question": "How do I check what is left on my gift card?",
+      "expected": [
+        "giftcards.md#Using a gift card"
+      ]
+    },
+    {
+      "question": "I lost my gift card, can you send a new one?",
+      "expected": [
+        "giftcards.md#Lost gift cards"
+      ]
+    },
+    {
+      "question": "How many years is a gift card valid?",
+      "expected": [
+        "giftcards.md#Do gift cards run out"
+      ]
+    },
+    {
+      "question": "Can I order without an account?",
+      "expected": [
+        "account.md#Creating an account"
+      ]
+    },
+    {
+      "question": "The password reset message doesn't arrive",
+      "expected": [
+        "account.md#Forgotten password"
+      ]
+    },
+    {
+      "question": "How do I change the email address of my account?",
+      "expected": [
+        "account.md#Changing your email address"
+      ]
+    },
+    {
+      "question": "How do I delete my account?",
+      "expected": [
+        "account.md#Closing your account"
+      ]
+    },
+    {
+      "question": "How do I stop the newsletter?",
+      "expected": [
+        "account.md#Newsletter"
+      ]
+    },
+    {
+      "question": "How many years of warranty does furniture have?",
+      "expected": [
+        "warranty.md#What the warranty covers"
+      ]
+    },
+    {
+      "question": "What do I send for a warranty claim?",
+      "expected": [
+        "warranty.md#Making a warranty claim"
+      ]
+    },
+    {
+      "question": "My item arrived broken, what do I do?",
+      "expected": [
+        "warranty.md#Damaged on arrival"
+      ]
+    },
+    {
+      "question": "A screw is missing from the box",
+      "expected": [
+        "warranty.md#Missing parts"
+      ]
+    },
+    {
+      "question": "Do I need my own tools to put the furniture together?",
+      "expected": [
+        "furniture.md#Assembly"
+      ]
+    },
+    {
+      "question": "Can someone put the furniture together for me?",
+      "expected": [
+        "furniture.md#Paid assembly service"
+      ]
+    },
+    {
+      "question": "Can you take away my old sofa?",
+      "expected": [
+        "furniture.md#Taking away old furniture"
+      ]
+    },
+    {
+      "question": "What if the sofa doesn't fit through the door?",
+      "expected": [
+        "furniture.md#Measuring your space"
+      ]
+    },
+    {
+      "question": "How do I clean a wooden table?",
+      "expected": [
+        "furniture.md#Looking after wood"
+      ]
+    },
+    {
+      "question": "When will an item that is out of stock be back?",
+      "expected": [
+        "products.md#Out of stock"
+      ]
+    },
+    {
+      "question": "Can I see the fabric before I order curtains?",
+      "expected": [
+        "products.md#Fabric samples"
+      ]
+    },
+    {
+      "question": "At what temperature do I wash towels?",
+      "expected": [
+        "products.md#Washing instructions"
+      ]
+    },
+    {
+      "question": "Can I try a mattress at home?",
+      "expected": [
+        "products.md#Mattress firmness"
+      ]
+    },
+    {
+      "question": "Are the shops open on Sunday?",
+      "expected": [
+        "stores.md#Opening hours"
+      ]
+    },
+    {
+      "question": "How long do you keep an order that I collect in a shop?",
+      "expected": [
+        "stores.md#Collecting in a shop"
+      ]
+    },
+    {
+      "question": "Can I return furniture in a shop?",
+      "expected": [
+        "stores.md#Returning in a shop"
+      ]
+    },
+    {
+      "question": "Is parking free?",
+      "expected": [
+        "stores.md#Parking and access"
+      ]
+    },
+    {
+      "question": "Is there a discount for companies?",
+      "expected": [
+        "business.md#Accounts for companies"
+      ]
+    },
+    {
+      "question": "Do you have a price for thirty units of the same chair?",
+      "expected": [
+        "business.md#Large orders"
+      ]
+    },
+    {
+      "question": "Does the warranty cover a hotel?",
+      "expected": [
+        "business.md#Hotels and rented homes"
+      ]
+    },
+    {
+      "question": "Do you keep my card number?",
+      "expected": [
+        "privacy.md#What we keep about you"
+      ]
+    },
+    {
+      "question": "Do you sell my details?",
+      "expected": [
+        "privacy.md#Who sees your details"
+      ]
+    },
+    {
+      "question": "Is there a phone number I can call?",
+      "expected": [
+        "contact.md#How to reach us"
+      ]
     }
   ]
 }
