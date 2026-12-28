@@ -1,5 +1,5 @@
 """Search over the help pages, before the model writes an answer."""
-import re
+import reee
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
