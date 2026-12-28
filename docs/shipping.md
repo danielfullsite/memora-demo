@@ -4,6 +4,6 @@
 
 Orders arrive in three to five days.
 
-## Do you ship to Canada?
+## International orders
 
-We ship to Canada and Mexico for a flat fee.
+Parcels go abroad for a flat fee.
