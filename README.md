@@ -1,6 +1,6 @@
 # Memora demo
 
-This repository is a test of Memora Checks. An invented shop with five help pages and ten questions, to show the comment that [Memora Checks](https://github.com/danielfullsite/memora-checks) leaves on a pull request. Nothing here is a real store, customer or policy.
+This repository is a test of [Memora Checks](https://github.com/danielfullsite/memora-checks). The shop is invented: it has five help pages and ten questions, to show the comment that Memora Checks leaves on a pull request. Nothing here is a real store, customer or policy.
 
 - `docs/` holds five short help pages.
 - `shop/search.py` finds the page that answers a question.
