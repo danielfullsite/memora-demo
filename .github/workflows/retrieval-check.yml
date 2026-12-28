@@ -1,50 +1,9 @@
-# Written by memora-checks init. It asks your questions on every change and names the ones that lost their source.
 name: Retrieval check
-
-on:
-  pull_request:
-
+on: pull_request
 permissions:
   contents: read
-
-env:
-  PIP_FIND_LINKS: ${{ github.workspace }}/wheels  # demo only: this version is not on PyPI yet
-
 jobs:
   retrieval:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-          fetch-depth: 2  # to have the target branch too
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.13"
-      - name: Ask the target branch the same questions
-        if: github.event_name == 'pull_request'
-        run: |
-          git worktree add --quiet --detach "$RUNNER_TEMP/before" HEAD^1
-          mkdir -p "$RUNNER_TEMP/before"
-          rm -rf "$RUNNER_TEMP/before"/retrieval-check
-          cp -R retrieval-check "$RUNNER_TEMP/before"/
-          cd "$RUNNER_TEMP/before"
-          python -m venv "$RUNNER_TEMP/venv"
-          . "$RUNNER_TEMP/venv/bin/activate"
-          pip install -r requirements.txt memora-checks==0.1.18.dev2
-          memora-checks run --record "$RUNNER_TEMP/before.jsonl"
-      - name: Install the app from requirements.txt
-        run: |
-          pip install -r requirements.txt memora-checks==0.1.18.dev2
-      - name: Name the questions that lost their source
-        run: memora-checks run --github-summary --pr-comment "$RUNNER_TEMP/memora-comment.json" --against "$RUNNER_TEMP/before.jsonl"
-      - name: Keep the result for memora-comment.yml
-        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
-        uses: actions/upload-artifact@v7
-        with:
-          name: memora-comment
-          path: ${{ runner.temp }}/memora-comment.json
-          if-no-files-found: ignore
-          overwrite: true
-          retention-days: 5
+      - uses: danielfullsite/memora-checks@9e28bbe35068fcdeed3d3970a44374bd811300b8

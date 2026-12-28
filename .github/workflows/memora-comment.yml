@@ -1,40 +1,14 @@
-# Written by memora-checks init. It writes the result of "Retrieval check" on the pull request, in one comment.
-# It never downloads or runs the code of the pull request. It works for forks too, once it is on the default branch.
 name: Memora comment
-
 on:
   workflow_run:
     workflows: [Retrieval check]
     types: [completed]
-
-permissions: {}
-
+permissions:
+  actions: read
+  pull-requests: write
 jobs:
   comment:
     if: github.event.workflow_run.event == 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: read  # demo only: to read wheels/
-      actions: read  # to read the result of the check
-      pull-requests: write  # to write one comment and update it
-    concurrency:
-      group: memora-comment-${{ github.event.workflow_run.head_repository.id }}-${{ github.event.workflow_run.head_branch }}
     steps:
-      - uses: actions/download-artifact@v8
-        continue-on-error: true  # no result means that the check did not finish, and the comment says so
-        with:
-          name: memora-comment
-          path: ${{ runner.temp }}/memora
-          run-id: ${{ github.event.workflow_run.id }}
-          github-token: ${{ github.token }}
-      # demo only: this version is not on PyPI yet, so it comes from wheels/ on the main branch, never from the pull request
-      - uses: actions/checkout@v6
-        with:
-          ref: main
-          path: main
-          sparse-checkout: wheels
-          persist-credentials: false
-      - run: pipx run --spec "$GITHUB_WORKSPACE/main/wheels/memora_checks-0.1.18.dev2-py3-none-any.whl" memora-checks comment "$RUNNER_TEMP/memora/memora-comment.json"
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+      - uses: danielfullsite/memora-checks@9e28bbe35068fcdeed3d3970a44374bd811300b8
