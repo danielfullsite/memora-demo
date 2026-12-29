@@ -6,4 +6,4 @@ jobs:
   retrieval:
     runs-on: ubuntu-latest
     steps:
-      - uses: danielfullsite/memora-checks@v0.1.21
+      - uses: danielfullsite/memora-checks@e4a02eec304e379da87e2177d78a57fd24ff6ab3
