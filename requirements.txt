@@ -1,1 +1,1 @@
-lancedb==0.37.1
+lancedb==0.42.1
