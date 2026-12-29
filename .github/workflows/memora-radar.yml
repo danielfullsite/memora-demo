@@ -1,0 +1,14 @@
+name: Memora Radar
+on:
+  pull_request:
+  schedule:
+    - cron: "23 9 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: danielfullsite/memora-checks/radar@e757163fd4dc2788a990c5ba998620f8b08f22b4
