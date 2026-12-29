@@ -1,0 +1,11 @@
+{
+  "question": "Can I return a sale item?",
+  "expected": [
+    "returns.md"
+  ],
+  "watched": {
+    "because": "broke",
+    "pull": 14,
+    "on": "2026-12-29"
+  }
+}
