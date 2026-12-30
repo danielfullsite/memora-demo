@@ -1,0 +1,37 @@
+# Written by memora-checks init. It asks your questions on every change and names the ones that lost their source.
+name: Retrieval check
+
+on:
+  pull_request:
+  push:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  retrieval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: 2  # to have the target branch too
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install the app from requirements.txt
+        run: |
+          pip install -r requirements.txt "memora-checks @ git+https://github.com/danielfullsite/memora-checks@da11ac4056f9659faf9a195107f0b31227d8f140#subdirectory=python"
+      - name: Name the questions that lost their source
+        run: memora-checks run --github-summary --pr-comment "$RUNNER_TEMP/memora-comment.json"
+      - name: Keep the result for memora-comment.yml
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: memora-comment
+          path: ${{ runner.temp }}/memora-comment.json
+          if-no-files-found: ignore
+          overwrite: true
+          retention-days: 5

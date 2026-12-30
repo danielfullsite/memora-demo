@@ -1,0 +1,4 @@
+{"id": "sale item refund", "relevant": ["returns.md"], "retrieved": ["returns.md", "account.md", "billing.md", "shipping.md", "warranty.md"]}
+{"id": "delivery to Canada", "relevant": ["shipping.md"], "retrieved": ["shipping.md", "account.md", "billing.md", "returns.md", "warranty.md"]}
+{"id": "broken handles", "relevant": ["warranty.md"], "retrieved": ["warranty.md", "account.md", "billing.md", "returns.md", "shipping.md"]}
+{"id": "VAT", "relevant": ["billing.md"], "retrieved": ["billing.md", "account.md", "returns.md", "shipping.md", "warranty.md"], "group": "draft"}
