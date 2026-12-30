@@ -1,0 +1,10 @@
+{"id": "How do I reset my password?", "relevant": ["docs/account.md"], "retrieved": ["docs/account.md", "docs/warranty.md", "docs/returns.md", "docs/shipping.md", "docs/billing.md"], "group": "draft"}
+{"id": "Where do I download an invoice?", "relevant": ["docs/billing.md"], "retrieved": ["docs/billing.md", "docs/warranty.md", "docs/shipping.md", "docs/returns.md", "docs/account.md"], "group": "draft"}
+{"id": "How long do I have to return something?", "relevant": ["docs/returns.md"], "retrieved": ["docs/returns.md", "docs/account.md", "docs/warranty.md", "docs/shipping.md", "docs/billing.md"], "group": "draft"}
+{"id": "When does my order arrive?", "relevant": ["docs/shipping.md"], "retrieved": ["docs/shipping.md", "docs/warranty.md", "docs/billing.md", "docs/returns.md", "docs/account.md"], "group": "draft"}
+{"id": "What does the warranty cover?", "relevant": ["docs/warranty.md"], "retrieved": ["docs/warranty.md", "docs/shipping.md", "docs/account.md", "docs/billing.md", "docs/returns.md"], "group": "draft"}
+{"id": "Can I change my email address?", "relevant": ["docs/account.md"], "retrieved": ["docs/account.md", "docs/returns.md", "docs/warranty.md", "docs/shipping.md", "docs/billing.md"], "group": "draft"}
+{"id": "Which cards do you accept?", "relevant": ["docs/billing.md"], "retrieved": ["docs/billing.md", "docs/shipping.md", "docs/returns.md", "docs/warranty.md", "docs/account.md"], "group": "draft"}
+{"id": "Can I return a sale item?", "relevant": ["docs/returns.md"], "retrieved": ["docs/returns.md", "docs/account.md", "docs/warranty.md", "docs/shipping.md", "docs/billing.md"], "group": "draft"}
+{"id": "Do you ship to Canada?", "relevant": ["docs/shipping.md"], "retrieved": ["docs/shipping.md", "docs/billing.md", "docs/returns.md", "docs/warranty.md", "docs/account.md"], "group": "draft"}
+{"id": "How do I claim the warranty?", "relevant": ["docs/warranty.md"], "retrieved": ["docs/warranty.md", "docs/account.md", "docs/billing.md", "docs/returns.md", "docs/shipping.md"], "group": "draft"}
