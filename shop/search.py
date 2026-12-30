@@ -8,7 +8,7 @@ STOP = {"the", "a", "an", "to", "of", "is", "are", "you", "your", "we", "it", "i
 
 def words(text):
     """Short words such as VAT stay, because customers search for them."""
-    return [word for word in re.findall(r"[a-z]+", text.lower()) if word not in STOP]
+    return [word for word in re.findall(r"[a-z]+", text.lower()) if len(word) > 3]
 
 
 def cosine_similarity(query, page):
