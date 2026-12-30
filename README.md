@@ -1,5 +1,11 @@
 # Memora demo
 
+[![Memora Checks for demo PR #14, PASS, 10/10 at k=5](reports/pr-14-badge.svg)](https://github.com/danielfullsite/memora-demo/actions/runs/52575544507/attempts/1) [![Memora Checks for demo PR #16, FAIL, 8/10 at k=5](reports/pr-16-badge.svg)](https://github.com/danielfullsite/memora-demo/actions/runs/52575543355/attempts/1)
+
+[Read the passing report](reports/pr-14.md) · [Read the failed report](reports/pr-16.md) · **[Test one question of your own](https://danielfullsite.github.io/memora-checks/try/#en/one)** · [Probar en español](https://danielfullsite.github.io/memora-checks/try/#es/one)
+
+Both badges link to specific runs of this fictional shop. Those runs checked the first **five** results. The two earlier examples below checked the first **two**.
+
 **Would you ship a search change that missed two of your customers’ questions?** This fictional shop has five help pages and ten questions. Open the two pull requests to see what [Memora Checks](https://github.com/danielfullsite/memora-checks) found.
 
 | Change | Questions that still found the right page in the top two results |

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="32" viewBox="0 0 280 32" role="img" aria-label="Memora demo · PR #16 · 8/10 at k=5 · FAIL · e566b2d"><title>Memora demo · PR #16 · 8/10 at k=5 · FAIL · e566b2d</title><rect x="0" y="0" width="280" height="32" rx="7" fill="#171529"/><rect x="144" y="0" width="136" height="32" rx="7" fill="#421d30"/><rect x="144" y="0" width="9" height="32" rx="0" fill="#421d30"/><g transform="translate(6 4) scale(0.0234375)">
+  <defs>
+    <linearGradient id="memora-violet" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1024" y2="1024">
+      <stop stop-color="#a88aff"/>
+      <stop offset="1" stop-color="#552fe8"/>
+    </linearGradient>
+  </defs>
+  <path stroke="url(#memora-violet)" stroke-width="76" fill="none"
+    d="M512 112a184 400 0 1 1 0 800a184 400 0 1 1 0-800Z
+       M858.41016 312a184 400 60 1 1-692.82032 400a184 400 60 1 1 692.82032-400Z
+       M165.58984 312a184 400-60 1 1 692.82032 400a184 400-60 1 1-692.82032-400Z"/>
+</g><text x="35" y="21" fill="white" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0">Memora · PR #16</text><text x="212" y="21" fill="#ff99a7" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="0">FAIL  ·  8/10 @5</text></svg>
