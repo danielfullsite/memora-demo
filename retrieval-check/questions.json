@@ -1,0 +1,34 @@
+{
+  "note": "Drafts by memora-checks init. Nobody has checked them. Read each one: is it something people ask, and is that the source it should find? Fix or delete it, then remove its \"draft\" line. A draft that loses its source is named and never fails the check. A checked question does fail it.",
+  "questions": [
+    {
+      "question": "sale item refund",
+      "expected": [
+        "returns.md"
+      ],
+      "from": "your tests expect this source: tests/test_search.py:17"
+    },
+    {
+      "question": "delivery to Canada",
+      "expected": [
+        "shipping.md"
+      ],
+      "from": "your tests expect this source: tests/test_search.py:17"
+    },
+    {
+      "question": "broken handles",
+      "expected": [
+        "warranty.md"
+      ],
+      "from": "your tests expect this source: tests/test_search.py:17"
+    },
+    {
+      "question": "VAT",
+      "expected": [
+        "billing.md"
+      ],
+      "draft": true,
+      "from": "tests/test_search.py:26 asks it; the source is what your search finds first today"
+    }
+  ]
+}

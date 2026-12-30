@@ -1,0 +1,32 @@
+# Written by memora-checks init. It writes the result of "Retrieval check" on the pull request, in one comment.
+# It never downloads or runs the code of the pull request. It works for forks too, once it is on the default branch.
+name: Memora comment
+
+on:
+  workflow_run:
+    workflows: [Retrieval check]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read  # to read the result of the check
+      pull-requests: write  # to write one comment and update it
+    concurrency:
+      group: memora-comment-${{ github.event.workflow_run.head_repository.id }}-${{ github.event.workflow_run.head_branch }}
+    steps:
+      - uses: actions/download-artifact@v8
+        continue-on-error: true  # no result means that the check did not finish, and the comment says so
+        with:
+          name: memora-comment
+          path: ${{ runner.temp }}/memora
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - run: pipx run --spec "memora-checks @ git+https://github.com/danielfullsite/memora-checks@da11ac4056f9659faf9a195107f0b31227d8f140#subdirectory=python" memora-checks comment "$RUNNER_TEMP/memora/memora-comment.json"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
