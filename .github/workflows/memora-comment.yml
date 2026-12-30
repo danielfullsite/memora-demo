@@ -6,9 +6,12 @@ on:
 permissions:
   actions: read
   pull-requests: write
+  issues: write
 jobs:
   comment:
     if: github.event.workflow_run.event == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: danielfullsite/memora-checks@v0.1.23
+      - uses: danielfullsite/memora-checks@81e69e0d032f4d7bbf0be428299d6aa2bfb2ceb9
+        with:
+          history: true
