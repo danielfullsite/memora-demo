@@ -2,20 +2,19 @@
 import re
 from pathlib import Path
 
-DOCS = Path(__file__).resolve().parent.parent / "docs"
-CHUNK = 60  # words
+import bm25s
+
+PAGES = sorted((Path(__file__).resolve().parent.parent / "docs").glob("*.md"))
 
 
 def words(text):
-    return set(re.findall(r"[a-z]+", text.lower()))
+    return [word for word in re.findall(r"[a-z]+", text.lower()) if len(word) > 2]
 
 
-def search(question, limit=5):
-    hits = []
-    for path in sorted(DOCS.glob("*.md")):
-        text = path.read_text(encoding="utf8").split()
-        for at in range(0, len(text), CHUNK):
-            part = " ".join(text[at:at + CHUNK])
-            hits.append({"source": path.name, "score": len(words(question) & words(part)), "text": part})
-    hits = [hit for hit in hits if hit["score"] > 2]
-    return sorted(hits, key=lambda hit: -hit["score"])[:limit]
+INDEX = bm25s.BM25()
+INDEX.index([words(path.read_text(encoding="utf8")) for path in PAGES], show_progress=False)
+
+
+def search(question, limit=3):
+    found, _ = INDEX.retrieve([words(question)], k=limit, show_progress=False)
+    return [{"source": f"docs/{PAGES[at].name}"} for at in found[0]]
