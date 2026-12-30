@@ -1,0 +1,10 @@
+{"id":"q01","relevant":["account.md"],"retrieved":["account.md","returns.md","warranty.md"]}
+{"id":"q02","relevant":["billing.md"],"retrieved":["billing.md","returns.md"]}
+{"id":"q03","relevant":["returns.md"],"retrieved":["returns.md","account.md","warranty.md"]}
+{"id":"q04","relevant":["shipping.md"],"retrieved":["shipping.md"]}
+{"id":"q05","relevant":["warranty.md"],"retrieved":["warranty.md"]}
+{"id":"q06","relevant":["account.md"],"retrieved":["account.md"]}
+{"id":"q07","relevant":["billing.md"],"retrieved":["billing.md"]}
+{"id":"q08","relevant":["returns.md"],"retrieved":["returns.md"]}
+{"id":"q09","relevant":["shipping.md"],"retrieved":["shipping.md","returns.md"]}
+{"id":"q10","relevant":["warranty.md"],"retrieved":["warranty.md","account.md","billing.md","returns.md"]}
