@@ -3,4 +3,4 @@ import trafilatura
 
 
 def read(html: str) -> str:
-    return trafilatura.extract(html, include_links=True) or ""
+    return trafilatura.extract(html, include_links=True, include_tables=True) or ""
