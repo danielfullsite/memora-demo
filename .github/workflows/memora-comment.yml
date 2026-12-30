@@ -11,4 +11,4 @@ jobs:
     if: github.event.workflow_run.event == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: danielfullsite/memora-checks@v0.1.22
+      - uses: danielfullsite/memora-checks@v0.1.23

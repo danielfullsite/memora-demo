@@ -11,4 +11,4 @@ jobs:
   radar:
     runs-on: ubuntu-latest
     steps:
-      - uses: danielfullsite/memora-checks/radar@v0.1.22
+      - uses: danielfullsite/memora-checks/radar@v0.1.23
