@@ -2,7 +2,7 @@
 
 ## When does my order arrive?
 
-Orders arrive in three to five days.
+Orders arrive in two to four days.
 
 ## Do you ship to Canada?
 
