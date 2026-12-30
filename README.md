@@ -30,3 +30,4 @@ If this helped you decide what to test, [star Memora Checks](https://github.com/
 - `retrieval-check/questions.json` holds ten questions and the page each one should find.
 
 The [GitHub Action](https://github.com/danielfullsite/memora-checks/blob/main/docs/guides/github-action.md) compares the search results on the base branch and the proposed change. It checks which pages the search retrieved. The wording of a generated answer needs its own test.
+
