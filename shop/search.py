@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-CHUNK = 60  # words
+CHUNK = 90  # words
 
 
 def words(text):
