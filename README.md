@@ -1,11 +1,26 @@
 # Memora demo
 
-This repository is a test of [Memora Checks](https://github.com/danielfullsite/memora-checks). The shop is invented: it has five help pages and ten questions, to show the comment that Memora Checks leaves on a pull request. Nothing here is a real store, customer or policy.
+**Would you ship a search change that missed two of your customers’ questions?** This fictional shop has five help pages and ten questions. Open the two pull requests to see what [Memora Checks](https://github.com/danielfullsite/memora-checks) found.
+
+| Change | Questions that still found the right page in the top two results |
+| --- | --- |
+| [Ignore short words in search](https://github.com/danielfullsite/memora-demo/pull/1#issuecomment-8161522363) | **8/10** · Sale returns and shipping to Canada lost their sources. |
+| [Edit the delivery time](https://github.com/danielfullsite/memora-demo/pull/2) | **10/10** · Every question kept its source. |
+
+## What happens if the same bug comes back?
+
+In [another test](https://github.com/danielfullsite/memora-demo/pull/14#issuecomment-8193272857), all ten questions found their sources again after the fix. We saved one question to watch on future changes — **Can I return a sale item?**
+
+[The next time the bug appeared](https://github.com/danielfullsite/memora-demo/pull/16#issuecomment-8193435556), Memora linked the failure back to the earlier pull request. The returns question failed the check. The shipping question also lost its source, but it was still a draft, so it was only reported.
+
+[Try one question without files](https://memora.services/try?lang=en&utm_source=github#pair) · [Probar en español](https://memora.services/try?lang=es&utm_source=github#pair) · [Watch a question on future pull requests](https://github.com/danielfullsite/memora-checks/blob/v0.1.22/docs/guides/pr-comment.md#watch-for-good-what-broke-once)
+
+If this helped you decide what to test, [star Memora Checks](https://github.com/danielfullsite/memora-checks) to find it again before your next search change.
+
+## Inside the demo
 
 - `docs/` holds five short help pages.
 - `shop/search.py` finds the page that answers a question.
 - `retrieval-check/questions.json` holds ten questions and the page each one should find.
 
-On every pull request, GitHub asks the ten questions on the main branch and on the change. If a question stops finding its page, one comment says which one, what it found before and what it finds now. If nothing changes, there is no comment.
-
-It uses [the GitHub Action of Memora Checks](https://github.com/danielfullsite/memora-checks/blob/main/docs/guides/github-action.md): the two short files in `.github/workflows/`.
+The [GitHub Action](https://github.com/danielfullsite/memora-checks/blob/main/docs/guides/github-action.md) compares the search results on the base branch and the proposed change. It checks which pages the search retrieved. The wording of a generated answer needs its own test.
